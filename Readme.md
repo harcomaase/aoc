@@ -1,5 +1,10 @@
 # advent of code
 
+## 2026
+
+- rust
+- execution times < 1s
+
 ## 2025
 
 - rust
